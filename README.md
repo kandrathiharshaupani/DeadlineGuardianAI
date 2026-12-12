@@ -191,4 +191,22 @@ API keys should be stored in environment variables and should never be committed
 
 
 \*\*Kandrathi Harshaupani\*\*
+## 📸 Application Screenshots
 
+### Dashboard
+![Dashboard](screenshots/Screenshot%202026-06-23%20223620.png)
+
+### Task Manager
+![Task Manager](screenshots/Screenshot%202026-06-23%20223636.png)
+
+### AI Study Planner
+![AI Study Planner](screenshots/Screenshot%202026-06-23%20223652.png)
+
+### Reminders
+![Reminders](screenshots/Screenshot%202026-06-23%20223706.png)
+
+### Study Timer
+![Study Timer](screenshots/Screenshot%202026-06-23%20223720.png)
+
+### User Profile
+![User Profile](screenshots/Screenshot%202026-06-23%20223733.png)

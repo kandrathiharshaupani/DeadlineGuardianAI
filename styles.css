@@ -1,0 +1,189 @@
+/* =========================
+   GLOBAL APP STYLE
+========================= */
+
+body {
+    background-color: #0b1220;
+    color: white;
+}
+
+.main {
+    background-color: #0b1220;
+}
+
+/* ===== HEADINGS ===== */
+.main-title {
+    font-size: 30px;
+    font-weight: 800;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.sub-title {
+    font-size: 16px;
+    color: #cbd5e1;
+    margin-bottom: 20px;
+}
+
+.section-heading {
+    font-size: 22px;
+    font-weight: 700;
+    color: white;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* ===== CARDS ===== */
+.task-card {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 15px;
+    border-radius: 16px;
+    margin-bottom: 12px;
+    border: 1px solid rgba(255,255,255,0.12);
+}
+
+.task-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 8px;
+}
+
+.task-meta {
+    color: #d1d5db;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+/* ===== METRIC CARDS ===== */
+.metric-card {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 20px;
+    border-radius: 16px;
+    text-align: center;
+    margin-bottom: 15px;
+    border: 1px solid rgba(255,255,255,0.12);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.metric-card h3 {
+    color: #cbd5e1;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.metric-card h1 {
+    color: #ffffff;
+    font-size: 32px;
+    margin: 0;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 15px;
+    border-radius: 14px;
+    margin-top: 10px;
+    color: white;
+    border: 1px solid rgba(255,255,255,0.12);
+}
+
+/* ===== INPUTS ===== */
+label {
+    color: white !important;
+    font-weight: 600 !important;
+}
+
+.stTextInput input,
+.stTextArea textarea,
+.stDateInput input,
+.stNumberInput input {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    border-radius: 10px !important;
+    font-size: 16px !important;
+    caret-color: #000000 !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #777777 !important;
+    opacity: 1 !important;
+}
+
+/* ===== SELECTBOX / DROPDOWN FIX ===== */
+
+/* closed select box */
+div[data-baseweb="select"] > div {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    border-radius: 10px !important;
+    min-height: 42px !important;
+    border: 1px solid #d1d5db !important;
+}
+
+/* text inside selected value */
+div[data-baseweb="select"] span,
+div[data-baseweb="select"] input,
+div[data-baseweb="select"] div {
+    color: #000000 !important;
+    fill: #000000 !important;
+}
+
+/* dropdown popup */
+div[role="listbox"] {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    border-radius: 10px !important;
+    border: 1px solid #d1d5db !important;
+    z-index: 99999 !important;
+}
+
+/* dropdown options */
+div[role="option"] {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+}
+
+/* hover */
+div[role="option"]:hover {
+    background-color: #f3f4f6 !important;
+    color: #000000 !important;
+}
+
+/* selected option */
+div[aria-selected="true"] {
+    background-color: #e5e7eb !important;
+    color: #000000 !important;
+}
+
+/* ===== DATE PICKER ===== */
+div[data-baseweb="calendar"] {
+    z-index: 9999 !important;
+    background-color: #ffffff !important;
+    color: #000000 !important;
+}
+
+div[data-baseweb="calendar"] * {
+    color: #000000 !important;
+}
+
+/* ===== REMINDER PAGE SPECIAL CARDS ===== */
+.overdue-card {
+    border-left: 6px solid #ef4444;
+    background: rgba(239, 68, 68, 0.12);
+}
+
+.today-card {
+    border-left: 6px solid #f59e0b;
+    background: rgba(245, 158, 11, 0.12);
+}
+
+.soon-card {
+    border-left: 6px solid #3b82f6;
+    background: rgba(59, 130, 246, 0.12);
+}
+
+.completed-card {
+    border-left: 6px solid #22c55e;
+    background: rgba(34, 197, 94, 0.12);
+}
